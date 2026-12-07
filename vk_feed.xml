@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-07 19:22">
+<yml_catalog date="2026-12-07 20:54">
   <shop>
     <name>ВОРОН АВТО | Запчасти Subaru</name>
     <company>ВОРОН АВТО</company>
@@ -43,13 +43,13 @@ OEM и подтверждённые кросс-номера (замены/ана
 
 Перед покупкой бесплатно сверим совместимость по VIN/Frame вашего Subaru — напишите в сообщения сообщества.
 
-Карточка на сайте: https://razbor.voronautoshop.ru/p2233</description>
+Полный каталог склада (3 300+ позиций) — на сайте razbor.voronautoshop.ru (поиск по артикулу p2233 или OEM).</description>
         <count>1</count>
       </offer>
       <offer id="442" available="true">
         <name>Усилитель бампера передний Subaru Outback / Legacy 2009 BR EJ253 57711AJ0109P</name>
         <url>https://razbor.voronautoshop.ru/p442</url>
-        <price>3300</price>
+        <price>3400</price>
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
         <vendor>Subaru</vendor>
@@ -76,10 +76,10 @@ OEM и подтверждённые кросс-номера (замены/ана
 
 Перед покупкой бесплатно сверим совместимость по VIN/Frame вашего Subaru — напишите в сообщения сообщества.
 
-Карточка на сайте: https://razbor.voronautoshop.ru/p442</description>
+Полный каталог склада (3 300+ позиций) — на сайте razbor.voronautoshop.ru (поиск по артикулу p442 или OEM).</description>
         <count>1</count>
       </offer>
-      <offer id="2975" available="true">
+      <offer id="2975" available="false">
         <name>Порог правый Subaru Legacy 2013 BM FB25 96051AJ020V2</name>
         <url>https://razbor.voronautoshop.ru/p2975</url>
         <price>3500</price>
@@ -108,8 +108,8 @@ OEM и подтверждённые кросс-номера (замены/ана
 
 Перед покупкой бесплатно сверим совместимость по VIN/Frame вашего Subaru — напишите в сообщения сообщества.
 
-Карточка на сайте: https://razbor.voronautoshop.ru/p2975</description>
-        <count>1</count>
+Полный каталог склада (3 300+ позиций) — на сайте razbor.voronautoshop.ru (поиск по артикулу p2975 или OEM).</description>
+        <count>0</count>
       </offer>
       <offer id="2889" available="true">
         <name>Дверь багажника Subaru Impreza 2011 G23 FB20 60809FJ0019P</name>
@@ -141,7 +141,7 @@ OEM и подтверждённые кросс-номера (замены/ана
 
 Перед покупкой бесплатно сверим совместимость по VIN/Frame вашего Subaru — напишите в сообщения сообщества.
 
-Карточка на сайте: https://razbor.voronautoshop.ru/p2889</description>
+Полный каталог склада (3 300+ позиций) — на сайте razbor.voronautoshop.ru (поиск по артикулу p2889 или OEM).</description>
         <count>1</count>
       </offer>
       <offer id="3237" available="true">
@@ -176,7 +176,7 @@ OEM и подтверждённые кросс-номера (замены/ана
 
 Перед покупкой бесплатно сверим совместимость по VIN/Frame вашего Subaru — напишите в сообщения сообщества.
 
-Карточка на сайте: https://razbor.voronautoshop.ru/p3237</description>
+Полный каталог склада (3 300+ позиций) — на сайте razbor.voronautoshop.ru (поиск по артикулу p3237 или OEM).</description>
         <count>1</count>
       </offer>
     </offers>
